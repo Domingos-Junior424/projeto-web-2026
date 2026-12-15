@@ -40,7 +40,7 @@
         <section class="duas-colunas" aria-labelledby="t-casa">
             <div>
                 <h2 id="t-casa">A Nossa Casa</h2>
-                <br>Abrimos para quem tem saudades da Guiné e para quem quer descobri-la. As receitas vêm das cozinhas das nossas famílias e fazem-se como sempre se fizeram: devagar.</br>
+                <p>Abrimos para quem tem saudades da Guiné e para quem quer descobri-la. As receitas vêm das cozinhas das nossas famílias e fazem-se como sempre se fizeram: devagar.</p>
                 <p>Venha com fome e com tempo. Nós tratamos do resto.</p>
                 <p><strong>Na cozinha:</strong> Carlita Da Silva. <strong>Na sala:</strong> Domingos júnior.</p>
             </div>

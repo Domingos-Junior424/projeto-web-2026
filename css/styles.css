@@ -1,11 +1,13 @@
 /* ------- 1. Variáveis (cores e fontes num só sítio) ------- */
 :root {
-    --fundo: #141815;
+
+    --fundo: #fff8e7;
     --superficie: #1e2520;
     --linha: #34403a;
     --verde-escuro: #0b3d1e;
     --verde: #3aa564;
     --amarelo: #f2c230;
+    --azul: #1e90ff;
 
     --texto: #f4efe4;
     --texto-suave: #b8b3a6;
@@ -102,7 +104,7 @@ img { max-width: 100%; display: block; }
 .botao {
     display: inline-block; background: var(--amarelo); color: #1a1a1a;
     font-weight: 600; text-decoration: none;
-    padding: 0.7rem 1.4rem; border: 0; border-radius: 999px;
+    padding: 0.7rem 1.4rem; border: 0; border-radius: 8px;
     font-family: inherit; font-size: 1rem; cursor: pointer;
 }
 .botao:hover { background: #ffd54f; }
@@ -110,7 +112,7 @@ img { max-width: 100%; display: block; }
 
 /* Foto da sala (página de contactos) */
 .foto {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
     border-radius: var(--raio);
 }
