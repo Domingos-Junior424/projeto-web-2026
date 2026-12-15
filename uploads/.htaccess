@@ -1,0 +1,4 @@
+# Sem código executável nas imagens enviadas
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
