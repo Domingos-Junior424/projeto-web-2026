@@ -1,7 +1,6 @@
 const campoPesquisa = document.querySelector('#pesquisa');
 const botoesCategoria = document.querySelectorAll('[data-filtro]');
 const pratos = document.querySelectorAll(".prato");
-const contador = document.querySelector('#contador');
 const semResultados = document.querySelector('#sem-resultados');
 
 let categoriaAtiva = 'todos';
@@ -22,11 +21,10 @@ function atualizarLista() {
 
         prato.hidden = !mostrar;
         if (mostrar) {
-            visiveis++; 
+            visiveis++;
         }
     });
 
-    contador.textContent = visiveis === 1 ? '1 prato' : visiveis + ' pratos';
     semResultados.hidden = visiveis !== 0;
 }
 

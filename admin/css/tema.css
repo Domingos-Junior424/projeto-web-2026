@@ -1,0 +1,21 @@
+/* Cores e fontes do admin (usadas em tailwind.config.js) */
+
+:root {
+  --fonte-titulo: Georgia, 'Times New Roman', serif;
+  --fonte-texto:  system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --fonte-mono:   ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Botões */
+  --cor-marca:         #b3261e;
+  /* Botões (rato por cima) */
+  --cor-marca-escura:  #8f1d17;
+  /* Foco */
+  --cor-foco:          #1e5631;
+  /* Painel lateral */
+  --cor-escuro:        #1e5631;
+  /* Opção ativa do painel */
+  --cor-escuro-realce: #163f24;
+  /* Fundo */
+  --cor-fundo:         #fbf7ec;
+  /* Texto */
+  --cor-texto:         #2a2118;
+}
